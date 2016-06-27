@@ -2,12 +2,13 @@
 
 To use Facebook API Client please follow this directions.
 
-1. Click on **My Apps** dropdown list and select **Add a New App**
-2. Select **website** and click on **Skip and Create App ID**
-3. Set **Display Name**, **Contact Email** and **Category** for application and click on Create App ID.
-4. Click on **Settings** from sidebar.
-5. Click on **+ Add Platform** button from footer and select **website**.
-6. Type **http://localhost:3000** to Site URL.
-7. Copy Application ID and App Secret to `.env` file.
+1. Go to [Facebook Developers](developers.facebook.com).
+2. Click on **My Apps** dropdown list and select **Add a New App**
+3. Select **website** and click on **Skip and Create App ID**
+4. Set **Display Name**, **Contact Email** and **Category** for application and click on Create App ID.
+5. Click on **Settings** from sidebar.
+6. Click on **+ Add Platform** button from footer and select **website**.
+7. Type **http://localhost:3000** to Site URL.
+8. Copy Application ID and App Secret to `.env` file.
 
 > Change **App Domains** and **Site URL** on deploy to production.
